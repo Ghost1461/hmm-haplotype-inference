@@ -134,7 +134,6 @@ def load_offspring_sequences(data_dir):
         markers_df,
         calls_df
     )
-
     return offspring_sequences
 
 
