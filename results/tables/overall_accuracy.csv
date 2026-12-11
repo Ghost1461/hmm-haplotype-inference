@@ -1,0 +1,3 @@
+switch_probability,correct_predictions,total_predictions,accuracy,accuracy_percentage
+0.02,1424,1440,0.9888888888888889,98.88888888888889
+0.15,1419,1440,0.9854166666666667,98.54166666666667

@@ -1,0 +1,5 @@
+switch_probability,is_missing,correct_predictions,total_predictions,accuracy,accuracy_percentage,observation_type
+0.02,False,1241,1250,0.9928,99.28,Observed
+0.02,True,183,190,0.9631578947368421,96.3157894736842,Missing
+0.15,False,1237,1250,0.9896,98.96000000000001,Observed
+0.15,True,182,190,0.9578947368421052,95.78947368421052,Missing

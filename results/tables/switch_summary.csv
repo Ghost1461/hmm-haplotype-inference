@@ -1,0 +1,3 @@
+switch_probability,total_true_switches,total_inferred_switches,mean_true_switches,mean_inferred_switches,mean_absolute_switch_error
+0.02,42,40,3.5,3.3333333333333335,0.16666666666666666
+0.15,42,52,3.5,4.333333333333333,0.8333333333333334
