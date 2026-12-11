@@ -1,8 +1,6 @@
 import numpy as np
 import pytest
 
-from itertools import product
-
 from src.viterbi import viterbi_decode
 
 def test_instructor_example():
